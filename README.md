@@ -1,3 +1,5 @@
+
+
 # LexLIP
 
 Official PyTorch implementation for ICCV23 paper **LexLIP: Lexicon-Bottlenecked Language-Image Pre-Training for Large-Scale Image-Text Sparse Retrieval**.
@@ -18,7 +20,7 @@ Official PyTorch implementation for ICCV23 paper **LexLIP: Lexicon-Bottlenecked 
 
 You can follow [VILT](https://github.com/dandelin/ViLT/blob/master/DATA.md) to get the datasets (gcc, f30k, coco, and sbu). Then organize the dataset as following structure:
 ```
-F30k
+f30k
 ├── f30k_data            
 │   ├── xxx.jpg           
 │   └── ...          
